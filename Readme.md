@@ -1,4 +1,4 @@
-md
+
 # Express File Manager
 
 A simple file manager application built using Node.js, Express.js, and EJS.
@@ -72,10 +72,7 @@ node app.js
 ## Usage
 
 Open your browser and visit:
-
-```txt
 http://localhost:3000
-```
 
 ---
 
@@ -91,7 +88,7 @@ http://localhost:3000
 
 ## Author
 
-Made by Your Name
+Archika Karan
 
 ```
 ```
